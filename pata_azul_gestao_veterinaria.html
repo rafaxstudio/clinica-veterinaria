@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pata Azul — Gestão Veterinária</title>
+<style>
+:root{--blue:#1769aa;--deep:#123b63;--mid:#3c94d4;--pale:#eaf5ff;--bg:#f5f9fd;--ink:#18334d;--muted:#71869a;--line:#e3edf5;--white:#fff;--shadow:0 8px 28px #17456b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:248px;background:#fff;border-right:1px solid var(--line);padding:22px 15px;display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:11px;padding:3px 9px 26px}.paw{width:42px;height:42px;border-radius:14px;background:var(--pale);display:grid;place-items:center;font-size:24px}.brand strong{display:block;font-size:18px;color:var(--deep);letter-spacing:-.4px}.brand small{font-size:9px;letter-spacing:1.5px;color:var(--muted);font-weight:800}.nav-label{padding:10px 12px 7px;color:#9aabba;font-size:10px;font-weight:800;letter-spacing:1.2px}.nav{display:grid;gap:4px}.nav button{border:0;background:transparent;color:#60788e;text-align:left;padding:11px 12px;border-radius:10px;display:flex;align-items:center;gap:12px;font-weight:600;transition:.18s}.nav button:hover{background:#f3f8fc;color:var(--blue)}.nav button.active{background:var(--pale);color:var(--blue);font-weight:750}.nav .ico{width:20px;text-align:center;font-size:17px}.side-bottom{margin-top:auto;padding:14px 10px;color:var(--muted);font-size:11px;border-top:1px solid var(--line)}.main{margin-left:248px;padding:27px 34px 50px;max-width:1600px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}.eyebrow{color:var(--muted);font-size:12px}.topbar h1{font-size:23px;margin:2px 0 0;letter-spacing:-.6px}.user{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12px}.avatar{width:36px;height:36px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;font-weight:800}.welcome{background:linear-gradient(115deg,#123b63,#1769aa 68%,#3c94d4);border-radius:18px;color:white;padding:27px 30px;display:flex;align-items:center;justify-content:space-between;overflow:hidden;box-shadow:var(--shadow);margin-bottom:22px}.welcome h2{font-size:23px;margin:0 0 6px}.welcome p{margin:0;color:#e1f1ff}.welcome .bigpaw{font-size:76px;opacity:.22;transform:rotate(-15deg);padding-right:22px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:23px}.stat,.panel,.module-card{background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.stat{padding:18px;display:flex;align-items:center;gap:13px}.stat-icon{width:43px;height:43px;border-radius:13px;background:var(--pale);display:grid;place-items:center;font-size:20px}.stat small{color:var(--muted);display:block;font-size:11px}.stat strong{font-size:24px;line-height:1.2}.dash-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.panel{padding:20px}.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.panel h3{margin:0;font-size:15px}.panel-sub{color:var(--muted);font-size:12px;margin-top:3px}.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.quick button{border:1px solid var(--line);background:#fff;border-radius:11px;padding:13px;text-align:left;color:var(--ink);font-weight:650;display:flex;gap:10px;align-items:center}.quick button:hover{border-color:#a8d2f2;background:#f8fcff}.quick span{font-size:18px}.empty{padding:24px;text-align:center;color:var(--muted);background:#f8fbfe;border-radius:11px}.empty .paw-empty{font-size:28px;display:block;margin-bottom:5px}.page-head{display:flex;align-items:flex-end;justify-content:space-between;margin:6px 0 20px}.page-head h2{margin:0;font-size:22px;letter-spacing:-.5px}.page-head p{margin:4px 0 0;color:var(--muted)}.primary,.secondary,.danger{border:0;border-radius:9px;padding:10px 15px;font-weight:700}.primary{background:var(--blue);color:white;box-shadow:0 4px 10px #1769aa26}.primary:hover{background:#105a96}.secondary{background:var(--pale);color:var(--blue)}.danger{background:#fff0f0;color:#b83c3c}.toolbar{display:flex;gap:10px;margin-bottom:14px}.search{flex:1;max-width:360px;position:relative}.search input{width:100%;padding:10px 13px 10px 36px;border:1px solid var(--line);border-radius:9px;background:white;outline:none}.search:before{content:"⌕";position:absolute;left:13px;top:7px;color:var(--muted);font-size:20px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:13px;background:white}.table{width:100%;border-collapse:collapse;min-width:650px}.table th{text-align:left;background:#f8fbfe;color:#71869a;font-size:10px;text-transform:uppercase;letter-spacing:.7px;padding:13px 15px}.table td{padding:13px 15px;border-top:1px solid #edf2f7;vertical-align:middle}.table tr:hover td{background:#fbfdff}.muted{color:var(--muted)}.pill{display:inline-block;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:700;background:var(--pale);color:var(--blue)}.pill.low{background:#fff4e8;color:#a8661a}.actions{display:flex;gap:6px}.icon-btn{border:1px solid var(--line);background:white;border-radius:7px;padding:5px 8px;color:#5c7890}.icon-btn:hover{background:var(--pale);color:var(--blue)}.modal-backdrop{position:fixed;inset:0;background:#102c46a6;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}.modal-backdrop.show{display:flex}.modal{width:min(680px,100%);max-height:90vh;overflow:auto;background:white;border-radius:17px;box-shadow:0 24px 80px #08233d40}.modal-head{padding:20px 23px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.modal-head h3{margin:0;font-size:18px}.close{border:0;background:#f1f6fa;border-radius:8px;width:32px;height:32px;color:var(--muted);font-size:20px}.modal-body{padding:21px 23px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:700;color:#526d84}.field input,.field select,.field textarea{border:1px solid #dce7f0;border-radius:8px;padding:10px 11px;outline:none;background:white;color:var(--ink);width:100%}.field input:focus,.field select:focus,.field textarea:focus{border-color:#70b2e5;box-shadow:0 0 0 3px #eaf5ff}.field textarea{min-height:82px;resize:vertical}.hint{font-size:11px;color:var(--muted)}.modal-foot{padding:15px 23px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:9px}.toast{position:fixed;right:22px;bottom:22px;background:#123b63;color:white;padding:12px 17px;border-radius:10px;box-shadow:var(--shadow);z-index:20;opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}.history-card{border:1px solid var(--line);border-radius:12px;padding:15px;margin-bottom:10px}.history-card h4{margin:0 0 4px}.mobile-menu{display:none}
+@media(max-width:1050px){.sidebar{width:210px}.main{margin-left:210px;padding:23px}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.sidebar{position:sticky;top:0;width:100%;height:auto;padding:10px 12px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:0 5px 9px}.brand .paw{width:34px;height:34px}.nav-label,.side-bottom{display:none}.nav{display:flex;overflow:auto;gap:5px;padding-bottom:2px}.nav button{white-space:nowrap;padding:8px 10px;font-size:12px}.nav .ico{font-size:15px;width:auto}.main{margin:0;padding:18px 14px 35px}.topbar{margin-bottom:18px}.topbar h1{font-size:20px}.user span{display:none}.welcome{padding:22px}.welcome h2{font-size:19px}.welcome .bigpaw{font-size:48px;padding:0}.stats{gap:9px}.stat{padding:12px;gap:9px}.stat-icon{width:35px;height:35px;font-size:17px}.stat strong{font-size:20px}.stat small{font-size:10px}.dash-grid{grid-template-columns:1fr}.page-head{align-items:flex-start;gap:12px;flex-direction:column}.toolbar{flex-direction:column}.search{max-width:none}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.modal-backdrop{padding:10px}.modal{max-height:94vh}.quick{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="paw">🐾</div><div><strong>Pata Azul</strong><small>GESTÃO VETERINÁRIA</small></div></div>
+ <div class="nav-label">MENU PRINCIPAL</div>
+ <nav class="nav" id="nav">
+  <button class="active" data-page="dashboard"><span class="ico">▦</span>Visão geral</button>
+  <button data-page="clientes"><span class="ico">♙</span>Clientes</button>
+  <button data-page="animais"><span class="ico">🐾</span>Animais</button>
+  <button data-page="funcionarios"><span class="ico">♧</span>Funcionários</button>
+  <button data-page="cargos"><span class="ico">▤</span>Cargos</button>
+  <button data-page="servicos"><span class="ico">✚</span>Serviços</button>
+  <button data-page="produtos"><span class="ico">▣</span>Produtos e estoque</button>
+  <button data-page="compras"><span class="ico">🛒</span>Compras</button>
+  <button data-page="atendimentos"><span class="ico">♡</span>Atendimentos</button>
+  <button data-page="historico"><span class="ico">▤</span>Histórico clínico</button>
+ </nav>
+ <div class="side-bottom">🐾 Cuidando de quem faz parte da família.<br>Versão acadêmica · Dados neste dispositivo</div>
+</aside>
+<main class="main">
+ <header class="topbar"><div><div class="eyebrow">Painel de controle / <span id="crumb">Visão geral</span></div><h1 id="pageTitle">Visão geral</h1></div><div class="user"><div class="avatar">PA</div><span>Equipe Pata Azul</span></div></header>
+ <section id="content"></section>
+</main>
+</div>
+<div class="modal-backdrop" id="backdrop"><div class="modal"><div class="modal-head"><h3 id="modalTitle">Novo cadastro</h3><button class="close" id="closeModal" aria-label="Fechar">×</button></div><form id="recordForm"><div class="modal-body"><div class="form-grid" id="formFields"></div></div><div class="modal-foot"><button type="button" class="secondary" id="cancelModal">Cancelar</button><button class="primary" type="submit">Salvar registro</button></div></form></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const STORE='pataAzulDataV1';
+const blank=()=>({clientes:[],animais:[],funcionarios:[],cargos:[],servicos:[],produtos:[],compras:[],atendimentos:[]});
+let db;try{db={...blank(),...JSON.parse(localStorage.getItem(STORE)||'{}')}}catch{db=blank()}
+let page='dashboard',editing=null,searchTerm='';
+const titles={dashboard:'Visão geral',clientes:'Clientes',animais:'Animais',funcionarios:'Funcionários',cargos:'Cargos',servicos:'Serviços',produtos:'Produtos e estoque',compras:'Compras',atendimentos:'Atendimentos',historico:'Histórico clínico'};
+const configs={
+ clientes:{singular:'Cliente',fields:[['nome','Nome completo','text',true],['cpf','CPF','text',true],['telefones','Telefone(s)','text',true,'Separe vários telefones por vírgula'],['cep','CEP','text'],['logradouro','Logradouro','text'],['numero','Número','text'],['complemento','Complemento','text'],['bairro','Bairro','text'],['cidade','Cidade','text'],['estado','Estado','text']] ,cols:['nome','cpf','telefones','cidade']},
+ animais:{singular:'Animal',fields:[['nome','Nome do animal','text',true],['especie','Espécie','select',true,['Cão','Gato','Ave','Réptil','Roedor','Outro']],['raca','Raça','text'],['sexo','Sexo','select',false,['Macho','Fêmea','Não informado']],['nascimento','Data de nascimento','date'],['peso','Peso (kg)','number'],['clienteId','Responsável','select',true,'clientes']],cols:['nome','especie','raca','clienteId']},
+ funcionarios:{singular:'Funcionário',fields:[['nome','Nome completo','text',true],['cpf','CPF','text',true],['telefones','Telefone(s)','text',true,'Separe vários telefones por vírgula'],['cep','CEP','text'],['logradouro','Logradouro','text'],['numero','Número','text'],['complemento','Complemento','text'],['bairro','Bairro','text'],['cidade','Cidade','text'],['estado','Estado','text'],['cargoId','Cargo','select',true,'cargos']],cols:['nome','cpf','cargoId','telefones']},
+ cargos:{singular:'Cargo',fields:[['nome','Nome do cargo','text',true],['salario','Salário (R$)','number',true]],cols:['nome','salario']},
+ servicos:{singular:'Serviço',fields:[['nome','Nome do serviço','text',true],['descricao','Descrição','textarea'],['preco','Preço (R$)','number',true]],cols:['nome','descricao','preco']},
+ produtos:{singular:'Produto',fields:[['nome','Nome do produto','text',true],['categoria','Categoria','text',true],['preco','Preço unitário (R$)','number',true],['quantidade','Quantidade em estoque','number',true],['minimo','Estoque mínimo','number',true]],cols:['nome','categoria','preco','quantidade','situacao']},
+ compras:{singular:'Compra',fields:[['clienteId','Cliente','select',true,'clientes'],['produtoId','Produto','select',true,'produtos'],['quantidade','Quantidade','number',true]],cols:['id','clienteId','produtoId','quantidade','total','data']},
+ atendimentos:{singular:'Atendimento',fields:[['animalId','Animal','select',true,'animais'],['funcionarioId','Funcionário responsável','select',true,'funcionarios'],['servicosIds','Serviços realizados','multiselect',true,'servicos'],['observacoes','Observações clínicas','textarea']],cols:['animalId','funcionarioId','servicosIds','total','data']}
+};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const money=v=>Number(v||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const find=(type,id)=>db[type]?.find(x=>x.id===id);
+const nameOf=(type,id)=>find(type,id)?.nome||'—';
+function save(){localStorage.setItem(STORE,JSON.stringify(db))}
+function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2400)}
+function go(p){page=p;searchTerm='';document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));document.getElementById('pageTitle').textContent=titles[p];document.getElementById('crumb').textContent=titles[p];render()}
+document.getElementById('nav').addEventListener('click',e=>{let b=e.target.closest('button[data-page]');if(b)go(b.dataset.page)});
+function render(){if(page==='dashboard')return dashboard();if(page==='historico')return historyPage();return listing(page)}
+function dashboard(){
+let low=db.produtos.filter(p=>Number(p.quantidade)<=Number(p.minimo));
+document.getElementById('content').innerHTML=`
+<div class="welcome"><div><h2>Olá! Bem-vinda à Pata Azul 🐾</h2><p>Um cuidado especial para cada patinha. Gerencie a rotina da clínica em um só lugar.</p></div><div class="bigpaw">🐾</div></div>
+<div class="stats">
+ <div class="stat"><div class="stat-icon">♙</div><div><small>Clientes cadastrados</small><strong>${db.clientes.length}</strong></div></div>
+ <div class="stat"><div class="stat-icon">🐾</div><div><small>Animais cadastrados</small><strong>${db.animais.length}</strong></div></div>
+ <div class="stat"><div class="stat-icon">♧</div><div><small>Funcionários</small><strong>${db.funcionarios.length}</strong></div></div>
+ <div class="stat"><div class="stat-icon">▣</div><div><small>Unidades em estoque</small><strong>${db.produtos.reduce((s,p)=>s+Number(p.quantidade||0),0)}</strong></div></div>
+</div>
+<div class="dash-grid">
+ <div class="panel"><div class="panel-head"><div><h3>Acesso rápido</h3><div class="panel-sub">Atalhos para tarefas frequentes</div></div></div><div class="quick">
+ <button data-quick="clientes"><span>♙</span>Cadastrar cliente</button><button data-quick="animais"><span>🐾</span>Cadastrar animal</button><button data-quick="atendimentos"><span>♡</span>Registrar atendimento</button><button data-quick="compras"><span>🛒</span>Registrar compra</button>
+ </div></div>
+ <div class="panel"><div class="panel-head"><div><h3>Atenção ao estoque</h3><div class="panel-sub">Produtos no limite ou abaixo do mínimo</div></div><span class="pill ${low.length?'low':''}">${low.length} alerta(s)</span></div>
+ ${low.length?low.map(p=>`<div style="display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)"><span>${esc(p.nome)}</span><strong class="muted">${p.quantidade} un.</strong></div>`).join(''):'<div class="empty"><span class="paw-empty">🐾</span>Nenhum alerta de estoque no momento.</div>'}
+ </div>
+</div>`;
+document.querySelectorAll('[data-quick]').forEach(b=>b.onclick=()=>{go(b.dataset.quick);openModal()});
+}
+function labelFor(type,key){return ({nome:'Nome',cpf:'CPF',telefones:'Telefone(s)',cidade:'Cidade',especie:'Espécie',raca:'Raça',clienteId:'Responsável',cargoId:'Cargo',salario:'Salário',descricao:'Descrição',preco:'Preço',categoria:'Categoria',quantidade:'Quantidade',situacao:'Situação',id:'Código',produtoId:'Produto',total:'Total',data:'Data',animalId:'Animal',funcionarioId:'Responsável',servicosIds:'Serviços',observacoes:'Observações'})[key]||key}
+function display(type,key,r){
+let v=r[key];
+if(key==='clienteId')return esc(nameOf('clientes',v));
+if(key==='cargoId')return esc(nameOf('cargos',v));
+if(key==='animalId')return esc(nameOf('animais',v));
+if(key==='funcionarioId')return esc(nameOf('funcionarios',v));
+if(key==='produtoId')return esc(nameOf('produtos',v));
+if(key==='servicosIds')return (v||[]).map(id=>esc(nameOf('servicos',id))).join(', ')||'—';
+if(key==='salario'||key==='preco'||key==='total')return money(v);
+if(key==='data')return v?new Date(v).toLocaleString('pt-BR'):'—';
+if(key==='situacao')return Number(r.quantidade)<=Number(r.minimo)?'<span class="pill low">Estoque baixo</span>':'<span class="pill">Disponível</span>';
+return esc(v)||'—';
+}
+function listing(type){
+let c=configs[type],rows=db[type]||[];
+let filtered=rows.filter(r=>JSON.stringify(r).toLowerCase().includes(searchTerm.toLowerCase()));
+document.getElementById('content').innerHTML=`<div class="page-head"><div><h2>${titles[type]}</h2><p>Cadastre, consulte e mantenha as informações organizadas.</p></div><button class="primary" id="addBtn">＋ Novo ${c.singular.toLowerCase()}</button></div>
+<div class="toolbar"><div class="search"><input id="searchInput" placeholder="Pesquisar ${titles[type].toLowerCase()}..." value="${esc(searchTerm)}"></div><span class="muted" style="align-self:center;font-size:12px">${filtered.length} registro(s)</span></div>
+<div class="table-wrap"><table class="table"><thead><tr>${c.cols.map(k=>`<th>${labelFor(type,k)}</th>`).join('')}<th>Ações</th></tr></thead><tbody>
+${filtered.length?filtered.map(r=>`<tr>${c.cols.map(k=>`<td>${display(type,k,r)}</td>`).join('')}<td><div class="actions"><button class="icon-btn" title="Editar" data-edit="${r.id}">✎</button><button class="icon-btn" title="Excluir" data-delete="${r.id}">⌫</button></div></td></tr>`).join(''):`<tr><td colspan="${c.cols.length+1}"><div class="empty"><span class="paw-empty">🐾</span>Nenhum registro encontrado.<br><span class="hint">Use “Novo ${c.singular.toLowerCase()}” para começar.</span></div></td></tr>`}
+</tbody></table></div>`;
+document.getElementById('addBtn').onclick=()=>openModal();
+document.getElementById('searchInput').oninput=e=>{searchTerm=e.target.value;let pos=e.target.selectionStart;listing(type);let inp=document.getElementById('searchInput');inp.focus();inp.setSelectionRange(pos,pos)};
+document.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>openModal(b.dataset.edit));
+document.querySelectorAll('[data-delete]').forEach(b=>b.onclick=()=>removeRecord(type,b.dataset.delete));
+}
+function historyPage(){
+let q=searchTerm.toLowerCase(),items=db.atendimentos.filter(a=>{let an=nameOf('animais',a.animalId);return an.toLowerCase().includes(q)}).sort((a,b)=>new Date(b.data)-new Date(a.data));
+document.getElementById('content').innerHTML=`<div class="page-head"><div><h2>Histórico clínico</h2><p>Consulte os atendimentos de cada animal, do mais recente ao mais antigo.</p></div></div><div class="toolbar"><div class="search"><input id="searchInput" placeholder="Pesquisar pelo nome do animal..." value="${esc(searchTerm)}"></div><span class="muted" style="align-self:center;font-size:12px">${items.length} atendimento(s)</span></div>
+${items.length?items.map(a=>`<article class="history-card"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div><h4>🐾 ${esc(nameOf('animais',a.animalId))}</h4><div class="muted">${display('atendimentos','data',a)} · ${esc(nameOf('funcionarios',a.funcionarioId))}</div></div><strong>${money(a.total)}</strong></div><p><b>Serviços:</b> ${display('atendimentos','servicosIds',a)}</p><p style="margin-bottom:0"><b>Observações:</b> ${esc(a.observacoes)||'Nenhuma observação registrada.'}</p></article>`).join(''):'<div class="empty"><span class="paw-empty">🐾</span>Nenhum atendimento encontrado para este animal.</div>'}`;
+document.getElementById('searchInput').oninput=e=>{searchTerm=e.target.value;historyPage();let i=document.getElementById('searchInput');i.focus();i.setSelectionRange(i.value.length,i.value.length)};
+}
+function openModal(id=null){
+let type=page,c=configs[type];if(!c)return;
+if(type==='animais'&&!db.clientes.length){toast('Cadastre um cliente antes de cadastrar um animal.');return}
+if(type==='funcionarios'&&!db.cargos.length){toast('Cadastre um cargo antes de cadastrar um funcionário.');return}
+if(type==='compras'&&(!db.clientes.length||!db.produtos.length)){toast('Cadastre ao menos um cliente e um produto antes da compra.');return}
+if(type==='atendimentos'&&(!db.animais.length||!db.funcionarios.length||!db.servicos.length)){toast('Cadastre animais, funcionários e serviços antes do atendimento.');return}
+editing=id;let rec=id?find(type,id):{};
+document.getElementById('modalTitle').textContent=(id?'Editar ':'Novo ')+c.singular.toLowerCase();
+let fields=c.fields.map(([key,label,kind,required,extra])=>{
+let value=rec?.[key]??'';
+if(kind==='select'){
+let opts=Array.isArray(extra)?extra.map(x=>[x,x]):(db[extra]||[]).map(x=>[x.id,x.nome]);
+return `<div class="field"><label>${label}${required?' *':''}</label><select name="${key}" ${required?'required':''}><option value="">Selecione...</option>${opts.map(([v,t])=>`<option value="${esc(v)}" ${String(value)===String(v)?'selected':''}>${esc(t)}</option>`).join('')}</select></div>`;
+}
+if(kind==='multiselect'){return `<div class="field full"><label>${label} *</label><select name="${key}" multiple required style="min-height:112px">${(db[extra]||[]).map(x=>`<option value="${x.id}" ${(value||[]).includes(x.id)?'selected':''}>${esc(x.nome)} — ${money(x.preco)}</option>`).join('')}</select><span class="hint">Segure Ctrl (ou Command) para selecionar mais de um serviço.</span></div>`}
+let val=kind==='number'?(value??''):value;
+return `<div class="field ${kind==='textarea'?'full':''}"><label>${label}${required?' *':''}</label>${kind==='textarea'?`<textarea name="${key}" ${required?'required':''}>${esc(val)}</textarea>`:`<input name="${key}" type="${kind}" ${kind==='number'?'min="0" step="0.01"':''} value="${esc(val)}" ${required?'required':''} ${extra&&typeof extra==='string'&&kind==='text'?'placeholder="'+esc(extra)+'"':''}>`}</div>`;
+}).join('');
+if(type==='compras'&&id){fields+=`<div class="field full"><span class="hint">Compra registrada em ${display(type,'data',rec)}. Para manter o estoque correto, compras já confirmadas não podem ser editadas.</span></div>`}
+document.getElementById('formFields').innerHTML=fields;
+if(type==='compras'&&id){document.querySelector('#recordForm button[type=submit]').disabled=true}
+else document.querySelector('#recordForm button[type=submit]').disabled=false;
+document.getElementById('backdrop').classList.add('show');
+}
+function closeModal(){document.getElementById('backdrop').classList.remove('show');editing=null}
+document.getElementById('closeModal').onclick=closeModal;document.getElementById('cancelModal').onclick=closeModal;
+document.getElementById('backdrop').onclick=e=>{if(e.target.id==='backdrop')closeModal()};
+function validCPF(cpf){cpf=String(cpf||'').replace(/\D/g,'');if(cpf.length!==11||/^(\d)\1+$/.test(cpf))return false;let sum=0;for(let i=0;i<9;i++)sum+=+cpf[i]*(10-i);let d=(sum*10)%11;if(d===10)d=0;if(d!==+cpf[9])return false;sum=0;for(let i=0;i<10;i++)sum+=+cpf[i]*(11-i);d=(sum*10)%11;if(d===10)d=0;return d===+cpf[10]}
+document.getElementById('recordForm').onsubmit=e=>{
+e.preventDefault();let type=page,form=e.target,fd=new FormData(form),obj={};for(let [k,v] of fd.entries()){if(k==='servicosIds')continue;obj[k]=v}
+if(type==='atendimentos')obj.servicosIds=[...form.elements.servicosIds.selectedOptions].map(o=>o.value);
+if(['clientes','funcionarios'].includes(type)){obj.telefones=(obj.telefones||'').split(',').map(x=>x.trim()).filter(Boolean).join(', ');if(!validCPF(obj.cpf)){toast('Informe um CPF válido.');return}if(db[type].some(x=>x.cpf.replace(/\D/g,'')===obj.cpf.replace(/\D/g,'')&&x.id!==editing)){toast('Este CPF já está cadastrado.');return}}
+if(type==='cargos'&&Number(obj.salario)<0||type==='servicos'&&Number(obj.preco)<0||type==='produtos'&&(Number(obj.preco)<0||Number(obj.quantidade)<0||Number(obj.minimo)<0)){toast('Valores e quantidades não podem ser negativos.');return}
+if(type==='compras'){
+let p=find('produtos',obj.produtoId);if(!p){toast('Selecione um produto válido.');return}
+let qty=Number(obj.quantidade);if(!Number.isInteger(qty)||qty<=0){toast('A quantidade deve ser um número inteiro maior que zero.');return}
+if(qty>Number(p.quantidade)){toast('Estoque insuficiente para esta compra.');return}
+obj.precoUnitario=Number(p.preco);obj.total=qty*Number(p.preco);obj.data=new Date().toISOString();obj.id=uid();p.quantidade=Number(p.quantidade)-qty;db.compras.push(obj);save();closeModal();toast('Compra registrada e estoque atualizado!');render();return;
+}
+if(type==='atendimentos'){
+let selected=obj.servicosIds||[];obj.total=selected.reduce((s,id)=>s+Number(find('servicos',id)?.preco||0),0);obj.data=new Date().toISOString();if(!selected.length){toast('Selecione pelo menos um serviço.');return}
+}
+if(type==='produtos'){obj.quantidade=Number(obj.quantidade);obj.minimo=Number(obj.minimo);obj.preco=Number(obj.preco)}
+if(type==='cargos')obj.salario=Number(obj.salario);if(type==='servicos')obj.preco=Number(obj.preco);
+if(editing){let index=db[type].findIndex(x=>x.id===editing);db[type][index]={...db[type][index],...obj}}
+else db[type].push({id:uid(),...obj});
+save();closeModal();toast(editing?'Registro atualizado com sucesso!':'Cadastro realizado com sucesso!');render();
+};
+function removeRecord(type,id){
+let msg='Deseja realmente excluir este registro?';if(type==='clientes'&&db.animais.some(a=>a.clienteId===id)){toast('Não é possível excluir: há animais vinculados a este cliente.');return}
+if(type==='cargos'&&db.funcionarios.some(f=>f.cargoId===id)){toast('Não é possível excluir: há funcionários vinculados a este cargo.');return}
+if(type==='animais'&&db.atendimentos.some(a=>a.animalId===id)){toast('Não é possível excluir: há atendimentos no histórico deste animal.');return}
+if(type==='funcionarios'&&db.atendimentos.some(a=>a.funcionarioId===id)){toast('Não é possível excluir: há atendimentos vinculados a este funcionário.');return}
+if(type==='produtos'&&db.compras.some(a=>a.produtoId===id)){toast('Não é possível excluir: há compras vinculadas a este produto.');return}
+if(type==='servicos'&&db.atendimentos.some(a=>a.servicosIds.includes(id))){toast('Não é possível excluir: este serviço consta em atendimentos.');return}
+if(!confirm(msg))return;db[type]=db[type].filter(x=>x.id!==id);save();toast('Registro excluído.');render();
+}
+render();
+</script>
+</body></html>
